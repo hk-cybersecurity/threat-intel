@@ -1,0 +1,540 @@
+[
+  {
+    "id": "cti-d63ebd33694fba03",
+    "title_en": "NHN Payco — data breach",
+    "title_zh": "NHN Payco — 資料外洩",
+    "organisation": "NHN Payco",
+    "organisation_zh": "NHN Payco",
+    "aliases": [],
+    "region": "KR",
+    "hk_relevance": "not_established",
+    "sector": "finance",
+    "category": "data_breach",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": null,
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "Reuters reported that the payments provider disclosed exposure of users’ personal information and notified regulators.",
+    "summary_zh": "路透社報道該支付服務供應商公布用戶個人資料外洩，並已通知監管機構。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": true,
+    "affected_individuals": null,
+    "operational_disruption": null,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "unknown",
+    "verification": "credibly_reported",
+    "confidence": "moderate",
+    "sources": [
+      {
+        "publisher": "Reuters",
+        "title": "South Korea’s NHN Payco says data breach exposed personal information of about 6 million users",
+        "url": "https://www.reuters.com/world/asia-pacific/south-koreas-nhn-payco-says-data-breach-affects-more-than-57-million-users-2026-12-08/",
+        "publication_date": "2026-12-08",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "secondary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-12-08"
+  },
+  {
+    "id": "cti-d63878f16979665d",
+    "title_en": "Australia Post — data breach",
+    "title_zh": "澳洲郵政 — 資料外洩",
+    "organisation": "Australia Post",
+    "organisation_zh": "澳洲郵政",
+    "aliases": [],
+    "region": "AU",
+    "hk_relevance": "not_established",
+    "sector": "transport",
+    "category": "data_breach",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": null,
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "Reuters reported that Australia Post disclosed a breach involving customer data and said its operations were unaffected.",
+    "summary_zh": "路透社報道澳洲郵政公布涉及客戶資料的外洩事故，並指業務運作未受影響。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": true,
+    "affected_individuals": null,
+    "operational_disruption": false,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "unknown",
+    "verification": "credibly_reported",
+    "confidence": "moderate",
+    "sources": [
+      {
+        "publisher": "Reuters",
+        "title": "Australia Post says hack exposes data of 5 million customers",
+        "url": "https://www.reuters.com/legal/litigation/australia-post-says-hack-exposes-data-5-million-customers-2026-12-08/",
+        "publication_date": "2026-12-08",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "secondary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-12-08"
+  },
+  {
+    "id": "cti-735ac5fc76e47171",
+    "title_en": "Hong Kong Baptist Hospital — unauthorised access",
+    "title_zh": "香港浸信會醫院 — 未經授權存取",
+    "organisation": "Hong Kong Baptist Hospital",
+    "organisation_zh": "香港浸信會醫院",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "direct",
+    "sector": "healthcare",
+    "category": "unauthorised_access",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": "2026-12-06",
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "The Department of Health said the hospital had reported unauthorised access to personal data on its website. The department requested an investigation report. The number affected was not stated.",
+    "summary_zh": "衞生署指醫院通報其網站的個人資料遭未經授權存取，並要求提交調查報告。公告未列明受影響人數。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": true,
+    "affected_individuals": null,
+    "operational_disruption": null,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "unknown",
+    "verification": "confirmed",
+    "confidence": "high",
+    "sources": [
+      {
+        "publisher": "HKSAR Government / ISD / DATA.GOV.HK",
+        "title": "DH follows up on internet security incident of Hong Kong Baptist Hospital",
+        "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600642.htm",
+        "publication_date": "2026-12-06",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "primary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-12-06"
+  },
+  {
+    "id": "cti-d408089700a576d1",
+    "title_en": "Water Supplies Department — unauthorised access",
+    "title_zh": "水務署 — 未經授權存取",
+    "organisation": "Water Supplies Department",
+    "organisation_zh": "水務署",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "direct",
+    "sector": "government",
+    "category": "unauthorised_access",
+    "occurrence_date": null,
+    "discovery_date": "2026-12-03",
+    "disclosure_date": "2026-12-05",
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "The department identified unauthorised access to an electronic application system on 3 December. Affected online applications were suspended; possible personal data leakage remained under investigation.",
+    "summary_zh": "水務署於12月3日發現電子申請系統遭未經授權存取，暫停受影響的網上申請服務。個人資料是否外洩仍在調查。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": null,
+    "affected_individuals": null,
+    "operational_disruption": true,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "medium",
+    "verification": "confirmed",
+    "confidence": "high",
+    "sources": [
+      {
+        "publisher": "HKSAR Government / ISD / DATA.GOV.HK",
+        "title": "WSD reports information security incident",
+        "url": "https://www.info.gov.hk/gia/general/202612/05/P2026120500705p.htm",
+        "publication_date": "2026-12-05",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "primary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-12-05"
+  },
+  {
+    "id": "cti-1bfbd67ca31f7e38",
+    "title_en": "Quality HealthCare Medical Services — unauthorised access",
+    "title_zh": "卓健醫療服務 — 未經授權存取",
+    "organisation": "Quality HealthCare Medical Services",
+    "organisation_zh": "卓健醫療服務",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "direct",
+    "sector": "healthcare",
+    "category": "unauthorised_access",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": "2026-11-30",
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "The Department of Health reported unauthorised access to personal data in a database. The Health Bureau suspended its eHealth connection.",
+    "summary_zh": "衞生署通報有資料庫內的個人資料遭未經授權存取，醫務衞生局暫停其醫健通系統連接。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": true,
+    "affected_individuals": null,
+    "operational_disruption": true,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "medium",
+    "verification": "confirmed",
+    "confidence": "high",
+    "sources": [
+      {
+        "publisher": "HKSAR Government / ISD / DATA.GOV.HK",
+        "title": "DH follows up on cybersecurity incident involving Quality Healthcare Medical Services",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000703.htm",
+        "publication_date": "2026-11-30",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "primary"
+      },
+      {
+        "publisher": "HKSAR Government / ISD / DATA.GOV.HK",
+        "title": "Health Bureau suspends Quality HealthCare Medical Services' eHealth system connection",
+        "url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000679.htm",
+        "publication_date": "2026-11-30",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "primary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-11-30"
+  },
+  {
+    "id": "cti-f9b617de1267d206",
+    "title_en": "A.S. Watson Group — other",
+    "title_zh": "屈臣氏集團 — 網絡安全事故",
+    "organisation": "A.S. Watson Group",
+    "organisation_zh": "屈臣氏集團",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "direct",
+    "sector": "retail",
+    "category": "other",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": null,
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "HKCERT referred to an incident disclosed by the group involving an external supplier. The available source did not establish the extent of impact.",
+    "summary_zh": "HKCERT提及集團公布的一宗涉及第三方供應商的事故，現有來源未確定影響範圍。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": null,
+    "affected_individuals": null,
+    "operational_disruption": null,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "unknown",
+    "verification": "credibly_reported",
+    "confidence": "moderate",
+    "sources": [
+      {
+        "publisher": "HKCERT",
+        "title": "Series of Cybersecurity Incidents Affecting Hong Kong Organisations: HKCERT Urges Organisations to Strengthen Data Risk Management",
+        "url": "https://www.hkcert.org/blog/series-of-cybersecurity-incidents-affecting-hong-kong-organisations-hkcert-urges-organisations-to-strengthen-data-risk-management",
+        "publication_date": "2026-11-18",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "secondary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-11-18"
+  },
+  {
+    "id": "cti-e0706e9494ef5d2a",
+    "title_en": "Hong Kong Metropolitan University — other",
+    "title_zh": "香港都會大學 — 網絡安全事故",
+    "organisation": "Hong Kong Metropolitan University",
+    "organisation_zh": "香港都會大學",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "direct",
+    "sector": "education",
+    "category": "other",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": null,
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "HKCERT referred to an incident potentially involving about 5,000 people; the figure was not a confirmed count.",
+    "summary_zh": "HKCERT提及一宗可能涉及約5,000人的事故；該數字並非已確認人數。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": null,
+    "affected_individuals": null,
+    "operational_disruption": null,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "unknown",
+    "verification": "credibly_reported",
+    "confidence": "moderate",
+    "sources": [
+      {
+        "publisher": "HKCERT",
+        "title": "Series of Cybersecurity Incidents Affecting Hong Kong Organisations: HKCERT Urges Organisations to Strengthen Data Risk Management",
+        "url": "https://www.hkcert.org/blog/series-of-cybersecurity-incidents-affecting-hong-kong-organisations-hkcert-urges-organisations-to-strengthen-data-risk-management",
+        "publication_date": "2026-11-18",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "secondary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-11-18"
+  },
+  {
+    "id": "cti-b1cbccf5020fae4d",
+    "title_en": "EGL Tours — unauthorised access",
+    "title_zh": "東瀛遊 — 未經授權存取",
+    "organisation": "EGL Tours",
+    "organisation_zh": "東瀛遊",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "direct",
+    "sector": "travel",
+    "category": "unauthorised_access",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": null,
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "HKCERT described unauthorised access to the administration system of an external IT provider. The source did not establish the full impact.",
+    "summary_zh": "HKCERT指出外部資訊科技服務供應商的管理系統遭未經授權存取，未確定完整影響。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": null,
+    "affected_individuals": null,
+    "operational_disruption": null,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "unknown",
+    "verification": "credibly_reported",
+    "confidence": "moderate",
+    "sources": [
+      {
+        "publisher": "HKCERT",
+        "title": "Series of Cybersecurity Incidents Affecting Hong Kong Organisations: HKCERT Urges Organisations to Strengthen Data Risk Management",
+        "url": "https://www.hkcert.org/blog/series-of-cybersecurity-incidents-affecting-hong-kong-organisations-hkcert-urges-organisations-to-strengthen-data-risk-management",
+        "publication_date": "2026-11-18",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "secondary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-11-18"
+  },
+  {
+    "id": "cti-f4a1a86a319e1db5",
+    "title_en": "Hospital Authority (Kowloon East Cluster) — data breach",
+    "title_zh": "醫院管理局（九龍東醫院聯網） — 資料外洩",
+    "organisation": "Hospital Authority (Kowloon East Cluster)",
+    "organisation_zh": "醫院管理局（九龍東醫院聯網）",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "direct",
+    "sector": "healthcare",
+    "category": "data_breach",
+    "occurrence_date": null,
+    "discovery_date": "2026-04-03",
+    "disclosure_date": null,
+    "date_basis": "source_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "HKPC reported that the Hospital Authority detected suspected unauthorised access and patient data leakage involving a third-party platform on 3 April. The authority said this was not a cyberattack; more than 56,000 patients were reported affected.",
+    "summary_zh": "生產力促進局報道，醫管局於4月3日發現涉及第三方平台的懷疑未經授權存取及病人資料外洩。醫管局指並非網絡攻擊；據報逾56,000名病人受影響。",
+    "translation": "assistant_generated",
+    "business_impact": null,
+    "personal_data_exposure": true,
+    "affected_individuals": null,
+    "operational_disruption": null,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "unknown",
+    "verification": "credibly_reported",
+    "confidence": "moderate",
+    "sources": [
+      {
+        "publisher": "HKPC / HKCERT",
+        "title": "Reports Unauthorised Access and Leak of Patient Data – Over 56,000 Individuals Affected HKCERT Urges Enhanced Protection and Proactive Risk Management",
+        "url": "https://www.hkpc.org/en/about-us/media-centre/media-message/2026/data-leakage-incident-involving-local-healthcare-establishment",
+        "publication_date": "2026-04-04",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "secondary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-04-04"
+  },
+  {
+    "id": "cti-75610fe6e0fe96b9",
+    "title_en": "Undisclosed airline (PCPD case) — accidental exposure",
+    "title_zh": "未具名航空公司（私隱專員公署個案） — 意外披露資料",
+    "organisation": "Undisclosed airline (PCPD case)",
+    "organisation_zh": "未具名航空公司（私隱專員公署個案）",
+    "aliases": [],
+    "region": "HK",
+    "hk_relevance": "regulatory",
+    "sector": "transport",
+    "category": "accidental_exposure",
+    "occurrence_date": null,
+    "discovery_date": null,
+    "disclosure_date": null,
+    "date_basis": "regulatory_report_publication",
+    "first_collected": "2026-12-10T18:08:00Z",
+    "last_updated": "2026-12-10T18:08:00Z",
+    "summary_en": "The PCPD published findings about a ground handling agent sending sample forms that contained the personal information of four people. The airline was not named in the announcement.",
+    "summary_zh": "私隱專員公署公布調查結果，指地勤代理發送載有四名人士個人資料的樣本表格。公告未有披露航空公司名稱。",
+    "translation": "assistant_generated",
+    "business_impact": "Hong Kong regulatory case; disclosure occurred through an overseas ground service agent.",
+    "personal_data_exposure": true,
+    "affected_individuals": 4,
+    "operational_disruption": null,
+    "financial_impact": null,
+    "threat_actor": null,
+    "cves": [],
+    "severity": "low",
+    "verification": "confirmed",
+    "confidence": "high",
+    "sources": [
+      {
+        "publisher": "PCPD",
+        "title": "Privacy Commissioner’s Office Publishes Investigation Findings on an Incident Relating to the Wrongful Disclosure of Personal Data Through Sample Forms by an Airline Company",
+        "url": "https://www.pcpd.org.hk/english/whatsnew/20260327.html",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-12-10T18:08:00Z",
+        "reliability": "primary"
+      }
+    ],
+    "recommendations": [
+      "review_access",
+      "monitor",
+      "response"
+    ],
+    "history": [
+      {
+        "timestamp": "2026-12-10T18:08:00Z",
+        "action": "seeded_from_public_source"
+      }
+    ],
+    "report_date": "2026-03-27"
+  }
+]

@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hk-cybersecurity.github.io/threat-intel/schemas/incident-v1.json",
+  "title": "CTI incident v1",
+  "type": "object",
+  "required": [
+    "id",
+    "title_en",
+    "title_zh",
+    "organisation",
+    "organisation_zh",
+    "aliases",
+    "region",
+    "hk_relevance",
+    "sector",
+    "category",
+    "occurrence_date",
+    "discovery_date",
+    "disclosure_date",
+    "date_basis",
+    "first_collected",
+    "last_updated",
+    "summary_en",
+    "summary_zh",
+    "translation",
+    "business_impact",
+    "personal_data_exposure",
+    "affected_individuals",
+    "operational_disruption",
+    "financial_impact",
+    "threat_actor",
+    "cves",
+    "severity",
+    "verification",
+    "confidence",
+    "sources",
+    "recommendations",
+    "history",
+    "report_date"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^cti-[a-z0-9-]{8,64}$"
+    },
+    "title_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "organisation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "organisation_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "region": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hk_relevance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sector": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "data_breach",
+        "ransomware",
+        "phishing",
+        "bec",
+        "unauthorised_access",
+        "ddos",
+        "malware",
+        "supply_chain",
+        "cloud",
+        "credential",
+        "insider",
+        "website",
+        "espionage",
+        "fraud",
+        "accidental_exposure",
+        "other"
+      ]
+    },
+    "occurrence_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "discovery_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "disclosure_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "date_basis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "first_collected": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "summary_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary_zh": {
+      "type": "string",
+      "minLength": 1
+    },
+    "translation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "business_impact": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "personal_data_exposure": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "affected_individuals": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "operational_disruption": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "financial_impact": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "threat_actor": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cves": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^CVE-[0-9]{4}-[0-9]{4,19}$"
+      }
+    },
+    "severity": {
+      "enum": [
+        "critical",
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
+    "verification": {
+      "enum": [
+        "confirmed",
+        "credibly_reported",
+        "unverified",
+        "disputed",
+        "retracted",
+        "under_investigation"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "moderate",
+        "low",
+        "unknown"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "publisher",
+          "title",
+          "url",
+          "publication_date",
+          "retrieved_at",
+          "reliability"
+        ],
+        "properties": {
+          "publisher": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "publication_date": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "reliability": {
+            "enum": [
+              "primary",
+              "secondary",
+              "unverified"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "timestamp",
+          "action"
+        ],
+        "properties": {
+          "timestamp": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "report_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}
