@@ -30,9 +30,43 @@ class PipelineTests(unittest.TestCase):
   import shutil
   with tempfile.TemporaryDirectory() as p:
    d=Path(p)/'data';c=Path(p)/'config';shutil.copytree(m.DATA,d);shutil.copytree(m.CONFIG,c)
-   old=m.read(d/'incidents.json'); m.write(d/'vulnerabilities.json',[{'fixture':'preserve me'}])
-   with patch.object(m,'DATA',d),patch.object(m,'CONFIG',c),patch.object(m,'fetch',side_effect=OSError('offline')):m.run()
-   self.assertEqual(sorted(m.read(d/'incidents.json'),key=lambda r:r['id']),sorted(old,key=lambda r:r['id']));self.assertEqual(m.read(d/'vulnerabilities.json'),[{'fixture':'preserve me'}]);self.assertEqual(m.read(d/'status.json')['mode'],'failed_preserved')
+   old=m.read(d/'incidents.json')
+   m.write(d/'vulnerabilities.json',[{'fixture':'preserve me'}])
+   # Isolate the test from live cooldown timestamps and editorial changes.
+   m.write(c/'review.json',[]);m.write(c/'corrections.json',[])
+   sources=[{'id':'fixture-source','enabled':True,'method':'rss',
+             'endpoint':'https://example.com/feed','language':'en',
+             'minimum_interval_seconds':3600}]
+   m.write(c/'sources.json',sources)
+   previous_success='2026-12-10T16:00:00Z'
+   m.write(d/'status.json',{'mode':'collected','sources':{},'last_success':previous_success})
+   with patch.object(m,'DATA',d),patch.object(m,'CONFIG',c),patch.object(m,'now',return_value=self.stamp),patch.object(m,'fetch',side_effect=OSError('offline')) as mock_fetch:
+    m.run()
+   mock_fetch.assert_called_once_with(sources[0]['endpoint'],{})
+   self.assertEqual(sorted(m.read(d/'incidents.json'),key=lambda r:r['id']),sorted(old,key=lambda r:r['id']))
+   self.assertEqual(m.read(d/'vulnerabilities.json'),[{'fixture':'preserve me'}])
+   status=m.read(d/'status.json')
+   self.assertEqual(status['mode'],'failed_preserved')
+   self.assertEqual(status['last_success'],previous_success)
+   self.assertEqual(status['sources']['fixture-source']['last_error'],'OSError')
+ def test_cooldown_skips_recent_sources(self):
+  import shutil
+  with tempfile.TemporaryDirectory() as p:
+   d=Path(p)/'data';c=Path(p)/'config';shutil.copytree(m.DATA,d);shutil.copytree(m.CONFIG,c)
+   m.write(c/'review.json',[]);m.write(c/'corrections.json',[])
+   m.write(c/'sources.json',[{'id':'fixture-source','enabled':True,'method':'rss',
+                             'endpoint':'https://example.com/feed','language':'en',
+                             'minimum_interval_seconds':3600}])
+   recent='2026-12-10T18:00:00Z'
+   previous={'last_attempt':recent,'last_success':recent,'last_error':None}
+   m.write(d/'status.json',{'mode':'collected','sources':{'fixture-source':previous},'last_success':recent})
+   with patch.object(m,'DATA',d),patch.object(m,'CONFIG',c),patch.object(m,'now',return_value=self.stamp),patch.object(m,'fetch') as mock_fetch:
+    m.run()
+   mock_fetch.assert_not_called()
+   status=m.read(d/'status.json')
+   self.assertEqual(status['mode'],'collected')
+   self.assertEqual(status['last_success'],recent)
+   self.assertEqual(status['sources']['fixture-source'],previous)
  def test_nullable_types(self):
   r=copy.deepcopy(self.rows);r[0]['affected_individuals']=-1
   with self.assertRaises(ValueError):m.validate(r)
