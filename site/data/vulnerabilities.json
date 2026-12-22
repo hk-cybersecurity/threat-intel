@@ -4006,7 +4006,7 @@
   {
     "cve": "CVE-2026-20122",
     "vendor": "Cisco",
-    "product": "Catalyst SD-WAN Manger",
+    "product": "Catalyst SD-WAN Manager",
     "date_added": "2026-04-20",
     "exploited": true,
     "cvss": null,
@@ -6470,7 +6470,7 @@
   {
     "cve": "CVE-2025-8876",
     "vendor": "N-able",
-    "product": "N-Central",
+    "product": "N-central",
     "date_added": "2025-08-13",
     "exploited": true,
     "cvss": null,
@@ -6484,7 +6484,7 @@
   {
     "cve": "CVE-2025-8875",
     "vendor": "N-able",
-    "product": "N-Central",
+    "product": "N-central",
     "date_added": "2025-08-13",
     "exploited": true,
     "cvss": null,
@@ -19756,7 +19756,7 @@
   {
     "cve": "CVE-2017-6744",
     "vendor": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "date_added": "2022-03-03",
     "exploited": true,
     "cvss": null,
@@ -19994,7 +19994,7 @@
   {
     "cve": "CVE-2017-12231",
     "vendor": "Cisco",
-    "product": "IOS software",
+    "product": "IOS Software",
     "date_added": "2022-03-03",
     "exploited": true,
     "cvss": null,
@@ -21156,7 +21156,7 @@
   {
     "cve": "CVE-2021-20038",
     "vendor": "SonicWall",
-    "product": "SMA 100 Appliances",
+    "product": "SMA100 Appliances",
     "date_added": "2022-01-28",
     "exploited": true,
     "cvss": null,
@@ -25440,7 +25440,7 @@
   {
     "cve": "CVE-2018-7600",
     "vendor": "Drupal",
-    "product": "Drupal Core",
+    "product": "Drupal core",
     "date_added": "2021-11-03",
     "exploited": true,
     "cvss": null,
