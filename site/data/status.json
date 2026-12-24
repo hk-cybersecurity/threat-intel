@@ -1,26 +1,26 @@
 {
-  "last_attempt": "2026-12-24T14:10:30Z",
-  "last_success": "2026-12-24T13:11:30Z",
+  "last_attempt": "2026-12-24T14:59:15Z",
+  "last_success": "2026-12-24T14:59:15Z",
   "sources": {
     "isd-en": {
       "etag": null,
-      "modified": "Thu, 24 Dec 2026 13:06:24 GMT",
-      "last_attempt": "2026-12-24T13:11:30Z",
-      "last_success": "2026-12-24T13:11:30Z",
+      "modified": "Thu, 24 Dec 2026 14:56:25 GMT",
+      "last_attempt": "2026-12-24T14:59:15Z",
+      "last_success": "2026-12-24T14:59:15Z",
       "last_error": null
     },
     "isd-zh": {
       "etag": null,
-      "modified": "Thu, 24 Dec 2026 13:06:43 GMT",
-      "last_attempt": "2026-12-24T13:11:30Z",
-      "last_success": "2026-12-24T13:11:30Z",
+      "modified": "Thu, 24 Dec 2026 14:56:40 GMT",
+      "last_attempt": "2026-12-24T14:59:15Z",
+      "last_success": "2026-12-24T14:59:15Z",
       "last_error": null
     },
     "cisa-kev": {
       "etag": "\"1eb564-66350b15a7588\"",
       "modified": "Wed, 23 Dec 2026 17:48:04 GMT",
-      "last_attempt": "2026-12-24T13:11:30Z",
-      "last_success": "2026-12-24T13:11:30Z",
+      "last_attempt": "2026-12-24T14:59:15Z",
+      "last_success": "2026-12-24T14:59:15Z",
       "last_error": null
     }
   },
