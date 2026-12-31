@@ -22,5 +22,29 @@
       "collected_at": "2026-12-31T14:08:50Z",
       "classification": "candidate_only"
     }
+  ],
+  "isd-P2026123100790": [
+    {
+      "key": "isd-P2026123100790",
+      "title": "DH continues to follow up on Internet security incident at private hospital announced earlier",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100790.htm",
+      "source": "isd-en",
+      "language": "en-HK",
+      "publication_date": "2026-12-31",
+      "collected_at": "2026-12-31T15:57:13Z",
+      "classification": "candidate_only"
+    }
+  ],
+  "isd-P2026123100705": [
+    {
+      "key": "isd-P2026123100705",
+      "title": "Cybersecurity incident involving HKPF Recruit app",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100705.htm",
+      "source": "isd-en",
+      "language": "en-HK",
+      "publication_date": "2026-12-31",
+      "collected_at": "2026-12-31T15:57:13Z",
+      "classification": "candidate_only"
+    }
   ]
 }
