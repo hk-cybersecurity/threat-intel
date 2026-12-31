@@ -1,5 +1,19 @@
 [
   {
+    "cve": "CVE-2026-160777",
+    "vendor": "Halo Service Solutions",
+    "product": "HaloPSA",
+    "date_added": "2026-12-31",
+    "exploited": true,
+    "cvss": null,
+    "epss": null,
+    "patch_available": null,
+    "publication_date": null,
+    "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "advisory": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+    "ransomware_use": "Unknown"
+  },
+  {
     "cve": "CVE-2026-94182",
     "vendor": "PaperCut",
     "product": "PaperCut NG/MF",
