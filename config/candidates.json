@@ -10,5 +10,17 @@
       "collected_at": "2026-12-29T11:00:05Z",
       "classification": "candidate_only"
     }
+  ],
+  "isd-P2026123100740": [
+    {
+      "key": "isd-P2026123100740",
+      "title": "醫務衞生局高度關注香港港安醫院資料外洩事故",
+      "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100740.htm",
+      "source": "isd-zh",
+      "language": "zh-HK",
+      "publication_date": "2026-12-31",
+      "collected_at": "2026-12-31T14:08:50Z",
+      "classification": "candidate_only"
+    }
   ]
 }
